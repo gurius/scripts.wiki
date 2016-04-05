@@ -34,5 +34,5 @@ then output will look like this:
 * "macvtire.sh"          convert from "0m:ac:ma:c0:0m:ac" to "0m-ac-ma-c0-0m-ac".
 * "v2tochki.sh"          convert from "0m:ac:ma:c0:0m:ac" or "0m-ac-ma-c0-0m-ac" to "0mac.mac0.0mac".
 
-For me it is an easyest way to solve a problem with different mac-address formats.
+For me it is an easiest way to solve a problem with different mac-address formats.
 Bonus: killskype.sh - I think you know what does that script.
