@@ -2,15 +2,15 @@
 
 Just run install_scripts from "." folder.
 
-#scripts/$ . install_scripts.sh
+`#scripts/$ . install_scripts.sh`
 
 
 "install_mscripts.sh" is a script which copy 4 scripts to a directory "~/scripts" and write an aliases in "~/.bashrc".
 
-1. mvt           ---- "macvtire.sh"
-2. mvd           :::: "macvdvoetochie.sh"
-3. mv2t           . . "v2tochki.sh"
-4. fmac           - : "iz2tochkivtivd.sh"
+`1. mvt           ---- "macvtire.sh"`
+`2. mvd           :::: "macvdvoetochie.sh"`
+`3. mv2t           . . "v2tochki.sh"`
+`4. fmac           - : "iz2tochkivtivd.sh"`
 
 
 "iz2tochkivtivd.sh" - convert mac-address from "0mac.mac0.0mac" format to "0m:ac:ma:c0:0m:ac" or "0m-ac-ma-c0-0m-ac" format.
