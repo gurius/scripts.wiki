@@ -1,4 +1,4 @@
-Welcome to the scripts wiki!
+### Welcome to the scripts wiki!
 
 Just run install_scripts from "." folder.
 
