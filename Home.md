@@ -2,6 +2,8 @@
 
 Just run install_scripts from "." folder.
 
+***
+
 `#scripts/$ . install_scripts.sh`
 
 
@@ -22,6 +24,8 @@ output of "fmac" command will be look like this:
 #$      --->	0m:ac:ma:c0:0m:ac    <---
 
 if second parameter will be "-"
+***
+
 
 #$fmac 0mac.mac0.0mac -
 
@@ -36,3 +40,6 @@ then output will look like this:
 
 For me it is an easiest way to solve a problem with different mac-address formats.
 Bonus: killskype.sh - I think you know what does that script.
+***
+
+***
